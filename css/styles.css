@@ -1,0 +1,18 @@
+.inicio{
+    height: 100vh;
+    background-image: url('../img/Copilot_20251027_185414.png');
+    background-size: cover;
+    color: rgb(74, 74, 183);
+    }
+    img{
+        height: 300px;
+        margin-top: 5%;
+        border-radius: 10%;
+    }
+    .menu{
+        background-color: rgb(150, 150, 255);
+        color: white;
+    }
+    input{
+        margin-right: 10%;
+    }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio1</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <link rel="stylesheet" href="../css/styles.css">
+      <script>
+        function cambiarTitulo() {
+          var nombre = document.getElementById("titulo");
+          if (nombre.innerText === 'del chico del anime: Miyamura') {
+              nombre.innerText = 'de la chica del anime: Horimiya';
+          } else {
+              nombre.innerText = 'del chico del anime: Miyamura';
+          }
+        }
+      </script>
+</head>
+<body>
+    <nav class="menu navbar navbar-expand-lg   navbar-dark">
+        <div class="container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03"
+            aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+    
+          <h3>AW_ACTIVIDAD 8</h3>
+    
+          <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0  ">
+              <li class="nav-item">
+                <a class="nav-link " href="../index.html">inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ejercicio2.html">Ejercicio 2</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ejercicio3.html">Ejercicio 3</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ejercicio4.html">Ejercicio 4</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="ejercicio5.html">Ejercicio 5</a>
+              </li>
+            </ul>
+          </div>
+          
+        </div>
+      </nav>
+
+      <header class="inicio text-end">
+        <div class="d-flex flex-column align-items-end mx-4 mt-4">
+          <h2><span>Nombre</span> <span id="titulo">del chico del anime: Miyamura</span></h2>
+          <input type="button" value="Cambiar titulo" onclick="cambiarTitulo();">
+        </div>
+      </header>
+      
+
+    
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+</body>
+</html>
